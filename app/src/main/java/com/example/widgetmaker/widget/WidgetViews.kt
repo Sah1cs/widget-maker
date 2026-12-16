@@ -76,5 +76,5 @@ object WidgetViews {
                 ?: context.getString(R.string.updating_hint)
         }
 
-    private fun mutedColor(color: Int): Int = (color and 0xFFFFFF) or 0x99000000
+    private fun mutedColor(color: Int): Int = (color and 0xFFFFFF) or 0x99000000.toInt()
 }
