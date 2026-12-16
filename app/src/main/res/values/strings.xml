@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widget Maker</string>
+    <string name="widget_description">Виджет-конструктор: текст, погода и курс валют</string>
+    <string name="empty_widget_hint">Откройте приложение, чтобы настроить виджет</string>
+    <string name="updating_hint">Загрузка данных…</string>
+</resources>
