@@ -15,9 +15,10 @@ import com.example.widgetmaker.data.WidgetMode
 import com.example.widgetmaker.data.WidgetStore
 import java.util.concurrent.TimeUnit
 
+private const val EXTRA_WIDGET_ID = "app_widget_id"
+
 object WidgetUpdater {
     const val WORK_NAME = "widget_refresh"
-    private const val EXTRA_WIDGET_ID = "app_widget_id"
 
     fun ensureScheduled(context: Context) {
         val request = PeriodicWorkRequestBuilder<RefreshWorker>(30, TimeUnit.MINUTES).build()
